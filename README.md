@@ -1,1 +1,1 @@
-<img width="9842" height="10544" alt="aws-3tier-architecture" src="https://github.com/user-attachments/assets/f9154cbd-bbad-4444-a244-3fa249a27d98" />
+<img width="9842" height="7159" alt="AWS" src="https://github.com/user-attachments/assets/1e52e408-49ee-46bc-a0a4-c4eed3845a36" />
